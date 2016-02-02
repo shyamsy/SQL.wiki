@@ -47,15 +47,19 @@ SELECT LTRIM('  STring  ')
 ##RTRIM()
 SELECT RTRIM('  STring  ')
 
+**SELECT LTRIM(RTRIM('  STring  '))**
 
+##REPLACE()
+SELECT REPLACE('string','st','The Lord of the ')
 
+##REPLICATE()
+SELECT REPLICATE('Ha',100)
 
+##REVERSE
+SELECT REVERSE('Malayalam')
 
-
-
-
-
-
+##STR
+SELECT STR(3.14159265359,6,5)
 
 #NUMERIC Functions
 ##ABS()
