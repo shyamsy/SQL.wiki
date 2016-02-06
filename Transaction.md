@@ -16,6 +16,9 @@ Club many SQL queries into a group and you will execute all of
 
 ##Transaction Control:
 **COMMIT:**save the changes
+
 **ROLLBACK :**rollback the changes
+
 **SAVEPOINT:**creates points within groups of transactions in which to ROLLBACK
+
 **SET TRANSACTION: ** Places a name on a transaction.
