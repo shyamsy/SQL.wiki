@@ -3,7 +3,7 @@
 * units or sequences of work accomplished in a logical order
 * manual fashion by a user or automatically
 
-Club many SQL queries into a group and you will execute all of
+Club many SQL queries into a group that you want execute
 
 ##Properties of Transactions:
 **->Atomicity:** All or none
@@ -21,4 +21,4 @@ Club many SQL queries into a group and you will execute all of
 
 **SAVEPOINT:**creates points within groups of transactions in which to ROLLBACK
 
-**SET TRANSACTION: ** Places a name on a transaction.
+**SET TRANSACTION:** Places a name on a transaction.
