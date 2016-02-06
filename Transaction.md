@@ -1,7 +1,7 @@
 ##Transaction
 * unit of work that is performed against a database
-*units or sequences of work accomplished in a logical order
-*manual fashion by a user or automatically
+* units or sequences of work accomplished in a logical order
+* manual fashion by a user or automatically
 
 Club many SQL queries into a group and you will execute all of
 
