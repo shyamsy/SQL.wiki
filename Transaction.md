@@ -105,7 +105,13 @@ SELECT * FROM dbo.T1
 
 --SET LOCK_TIMEOUT -1 --Default timeout , Unlimited
 
+##SAVEPOINT command
 
+SAVEPOINT SAVEPOINT_NAME
+
+ROLLBACK TO SAVEPOINT_NAME
+
+###Example:
 
 
 
