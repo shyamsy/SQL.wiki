@@ -91,4 +91,16 @@ Commit tran
 SELECT * from T1
 
 
+**Run the following query it tab1**
 
+BEGIN TRAN
+
+UPDATE dbo.T1 SET col2 = 'BB' WHERE keycol = 2;
+
+**Then, run the following in tab2**
+
+SET LOCK_TIMEOUT 5000;  --Msg 1222 , Lock request time out period exceeded.
+
+SELECT * FROM dbo.T1
+
+--SET LOCK_TIMEOUT -1 --Default timeout , Unlimited
