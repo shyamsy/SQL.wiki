@@ -104,3 +104,12 @@ SET LOCK_TIMEOUT 5000;  --Msg 1222 , Lock request time out period exceeded.
 SELECT * FROM dbo.T1
 
 --SET LOCK_TIMEOUT -1 --Default timeout , Unlimited
+
+
+
+
+
+
+
+
+##Lock Escalation
