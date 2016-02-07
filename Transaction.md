@@ -23,8 +23,8 @@ Club many SQL queries into a group that you want execute
 
 **SET TRANSACTION:** Places a name on a transaction.
 
+###/*Create a table using below quesy*/
 
-/*Create a table using below quesy*/
 SET NOCOUNT ON;
 
 IF DB_ID('testdb') IS NULL CREATE DATABASE testdb;
