@@ -168,11 +168,15 @@ ROLLBACK tran SP3
 
 Isolation levels allow you to control the consistency level when multiple processes might be running concurrently.
 
+_Four isolation levels based on locking and blockingthat implement a pessimistic concurrency model_
 1. read uncommitted
 2. read committed
 3. repeatable read
 4. serializable
 
+_two isolation levels based on row versioning that implement an optimistic model_
+5. snapshot
+6. read committed snapshot
 
 
 
