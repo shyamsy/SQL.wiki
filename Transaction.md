@@ -63,7 +63,32 @@ INSERT INTO dbo.T2(keycol, col1, col2) VALUES
 (2, 202, 'Y'),
 (3, 203, 'Z');
 
+**/*Transaction example1 */**
 
+BEGIN TRAN
+
+INSERT INTO dbo.T1(keycol, col1, col2) VALUES(4, 101, 'C');
+
+INSERT INTO dbo.T2(keycol, col1, col2) VALUES(4, 201, 'X');
+
+--Rollback
+
+COMMIT TRAN
+
+SELECT * from T1
+
+
+**/*Transaction Example2*/**
+
+BEGIN TRAN
+
+UPDATE dbo.T1 SET col2 = 'BB' WHERE keycol = 2;
+
+--Rollback
+
+Commit tran
+
+SELECT * from T1
 
 
 
