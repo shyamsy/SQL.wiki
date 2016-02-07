@@ -166,7 +166,12 @@ ROLLBACK tran SP3
 
 ##Isolation Levels
 
-Isolation levels allow you to control the consistency level
+Isolation levels allow you to control the consistency level when multiple processes might be running concurrently.
+
+1. read uncommitted
+2. read committed
+3. repeatable read
+4. serializable
 
 
 
