@@ -168,15 +168,33 @@ ROLLBACK tran SP3
 
 Isolation levels allow you to control the consistency level when multiple processes might be running concurrently.
 
-_Four isolation levels based on locking and blockingthat implement a pessimistic concurrency model_
-1. read uncommitted
-2. read committed
+_Four isolation levels based on locking and blocking that implement a pessimistic concurrency model_
+
+1. read committed
+2. read uncommitted
 3. repeatable read
 4. serializable
 
 _two isolation levels based on row versioning that implement an optimistic model_
+
 5. snapshot
 6. read committed snapshot
+
+##consistency-related problems
+
+* Dirty reads
+* Lost updates
+* Nonrepeatable reads (also known as inconsistent analysis)
+* Phantoms
+
+##Read Uncommitted
+User will not request for shared lock. So he will not be in conflict with session that modify data.
+Which means he can read data that is not locked exclusively, and will not interfere with processes that modify the data.
+
+**Disadvantage:** uncommitted changes can be read i.e. dirty reads
+
+Worst isolation level in terms of consistency but the best in terms of concurrency.
+
 
 
 
