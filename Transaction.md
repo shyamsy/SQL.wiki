@@ -149,6 +149,7 @@ SELECT * from CUSTOMERSnew
 
 
 /*SAVEPOINT*/
+
 BEGIN Tran
 SAVE TRAN SP1
 DELETE FROM CUSTOMERSnew WHERE ID=1;
@@ -161,6 +162,11 @@ DELETE FROM CUSTOMERSnew WHERE ID=3;
 
 
 ROLLBACK tran SP3
+
+
+##Isolation Levels
+
+Isolation levels allow you to control the consistency level
 
 
 
