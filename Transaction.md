@@ -22,3 +22,7 @@ Club many SQL queries into a group that you want execute
 **SAVEPOINT:**creates points within groups of transactions in which to ROLLBACK
 
 **SET TRANSACTION:** Places a name on a transaction.
+
+
+
+_Note:_ SQL Server doesn’t automatically roll back a transaction as a result of any failure
